@@ -8,3 +8,4 @@ def test_add():
 def test_greet():
     """Проверяет, что greet('PM') возвращает 'Hello, PM!'."""
     assert greet("PM") == "Hello, PM!"
+from app import add, greet, multiply
